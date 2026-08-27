@@ -10,6 +10,13 @@ tarayıcıya veren küçük bir Flask uygulaması.
 
 > 🇬🇧 English: **[README.md](README.md)**
 
+> ⚠️ **Yalnızca kişisel ve eğitim amaçlı kullanım içindir.**
+> YouTube'dan, YouTube'un kendi sunduğu özellikler dışında bir yolla içerik indirmek
+> [Hizmet Şartları'na](https://www.youtube.com/t/terms) aykırıdır. Yalnızca indirme hakkına
+> sahip olduğunuz içerikleri indirin, telif hakkı sahiplerinin haklarına saygı gösterin ve
+> bu uygulamayı herkese açık bir servis olarak yayınlamayın. Kötüye kullanımdan geliştirici
+> sorumlu değildir.
+
 ---
 
 ## Bu depo neden işinize yarayabilir?
@@ -151,12 +158,6 @@ Oynatma listeleri kapalıdır (`noplaylist`) — tek bağlantı, tek dosya.
 | İndirmeler birden bozuldu | `pip install -U yt-dlp yt-dlp-ejs` — YouTube sık değişir, eski sürümler çabuk bozulur |
 
 Buradaki neredeyse her sorunun en etkili çözümü yt-dlp'yi güncel tutmaktır.
-
-## Yasal uyarı
-
-Bu proje kişisel ve eğitim amaçlıdır. Yalnızca indirme hakkına sahip olduğunuz içerikleri
-indirin; YouTube Hizmet Şartları'na ve telif hakkı sahiplerinin haklarına saygı gösterin.
-Kötüye kullanımdan geliştirici sorumlu değildir.
 
 ## Lisans
 

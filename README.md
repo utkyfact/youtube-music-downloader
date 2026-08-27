@@ -11,6 +11,12 @@ and hands the file straight to your browser.
 > 🇹🇷 Türkçe açıklama için: **[README.tr.md](README.tr.md)**
 > The web interface itself is in Turkish.
 
+> ⚠️ **Personal and educational use only.**
+> Downloading from YouTube by any means other than the features YouTube itself provides is
+> against its [Terms of Service](https://www.youtube.com/t/terms). Only download content you
+> have the right to download, respect the rights of copyright holders, and do not run this as
+> a public-facing service. The author accepts no responsibility for misuse.
+
 ---
 
 ## Why this repo might be useful to you
@@ -150,12 +156,6 @@ Playlists are disabled (`noplaylist`) — one link, one file.
 | Downloads suddenly break | `pip install -U yt-dlp yt-dlp-ejs` — YouTube changes often, old versions break fast |
 
 Keeping yt-dlp up to date is the single most effective fix for almost every problem here.
-
-## Legal
-
-This project is for personal, educational use. Only download content you have the right
-to download, and respect YouTube's Terms of Service and the rights of copyright holders.
-The author accepts no responsibility for misuse.
 
 ## License
 
