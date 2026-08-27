@@ -1,0 +1,49 @@
+# --- Binaries (GitHub'ın 100 MB dosya sınırını aşar / exceed GitHub's 100 MB limit) ---
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+*.exe
+
+# --- İndirilen dosyalar / downloaded media ---
+static/muzikler/*
+!static/muzikler/.gitkeep
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.opus
+*.part
+*.ytdl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Sanal ortamlar / virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Editör / IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- İşletim sistemi / OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Gizli bilgiler / secrets ---
+.env
+*.env
+cookies.txt

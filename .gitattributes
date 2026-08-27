@@ -1,0 +1,16 @@
+# Satır sonlarını depoda LF olarak sakla / normalise line endings to LF in the repo
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.html  text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.json  text eol=lf
+
+# İkili dosyalar / binary files
+*.exe   binary
+*.mp3   binary
+*.mp4   binary
+*.png   binary
+*.jpg   binary
+*.ipynb binary
