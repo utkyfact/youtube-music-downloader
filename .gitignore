@@ -5,8 +5,8 @@ ffplay.exe
 *.exe
 
 # --- İndirilen dosyalar / downloaded media ---
-static/muzikler/*
-!static/muzikler/.gitkeep
+static/downloads/*
+!static/downloads/.gitkeep
 *.mp3
 *.mp4
 *.m4a

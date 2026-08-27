@@ -24,7 +24,7 @@ from flask import Flask, abort, jsonify, render_template, request, send_file, ur
 app = Flask(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
-DOWNLOAD_DIR = BASE_DIR / 'static' / 'muzikler'
+DOWNLOAD_DIR = BASE_DIR / 'static' / 'downloads'
 
 # İndirilen dosyalar iş (job) klasörlerinde tutulur; bu süreden eski olanlar
 # yeni bir indirme başlarken silinir.

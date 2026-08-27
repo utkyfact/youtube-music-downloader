@@ -138,7 +138,7 @@ Example response:
 1. The submitted address is validated against a YouTube domain allow-list and an
    11-character video ID pattern, then normalised to `https://www.youtube.com/watch?v=<id>`.
    User input never reaches yt-dlp unchecked.
-2. A job folder is created at `static/muzikler/<job_id>/` (32 hex chars).
+2. A job folder is created at `static/downloads/<job_id>/` (32 hex chars).
 3. yt-dlp downloads into that folder, using the detected JS runtime and FFmpeg.
 4. `/file/<job_id>` serves the result as an attachment. The job ID pattern
    (`^[0-9a-f]{32}$`) blocks path traversal.

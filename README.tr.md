@@ -140,7 +140,7 @@ python -m unittest -v
 1. Girilen adres YouTube alan adı beyaz listesine ve 11 karakterlik video kimliği
    biçimine karşı doğrulanır, sonra `https://www.youtube.com/watch?v=<id>` biçimine
    çevrilir. Kullanıcı girdisi yt-dlp'ye denetlenmeden ulaşmaz.
-2. `static/muzikler/<job_id>/` altında (32 onaltılık karakter) bir iş klasörü açılır.
+2. `static/downloads/<job_id>/` altında (32 onaltılık karakter) bir iş klasörü açılır.
 3. yt-dlp, bulunan JS çalışma zamanı ve FFmpeg ile bu klasöre indirir.
 4. `/file/<job_id>` sonucu ek olarak gönderir. Kimlik biçimi (`^[0-9a-f]{32}$`)
    dizin dışına çıkma (path traversal) denemelerini engeller.
